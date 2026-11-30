@@ -57,8 +57,4 @@ Deploy:   drop `index.html` at a repo root, enable GitHub Pages (repo
    & year, the three metrics (question on top, bold answer below), real example sentences
    quietest->fanciest each linking to the actual Michelin restaurant page, a guess box
    ("what do you think the word is?" -> localStorage), and "see where it sits on the map".
-6. **Footer** — Yue's first-person essay (amazement -> cultural cue -> Bourdieu -> method ->
-   Anglocentric caveat-as-insight -> closing amazement), byline, data facts, repo link,
-   and a legal/non-affiliation disclaimer. Pixel two-diners (wine + fork, fish + greens).
-
-#
+6. **Footer** — a short summary essay (
