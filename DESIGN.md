@@ -4,7 +4,7 @@ An interactive webpage by Yue Yin: a creative, public-facing demo of the Micheli
 foreign-words (culinary loanwords) research. Self-contained single file, meant to be
 shared (e.g. with professors / as a portfolio piece) and hosted on GitHub Pages.
 
-## Files (all new; the original project CSVs/notebooks are never modified)
+## Files 
 - `index.html`         — the whole site. Data is inlined as `const DATA = {...}`, so it
                          works by double-click (needs internet only for the Plotly CDN
                          and the Cormorant Garamond web font) and deploys as-is.
@@ -28,7 +28,7 @@ Deploy:   drop `index.html` at a repo root, enable GitHub Pages (repo
 - ~1,891 borrowed words kept (word appears in >=3 sentences, has a real foreign origin,
   not a bare fragment, not in the manual DROP list).
 
-## The three measures (per word) — framed as "framing", not "the word's meaning"
+## The three measures (per word) — framed as "framing" instead of "the word's meaning"
 - **skew** = mean "framing" of the sentences a word appears in, 1 (casual) .. 4 (upscale),
   from a price-tier classifier on sentence embeddings (all-MiniLM-L6-v2). Shown as
   "How is it usually framed?" -> Casual / Middle / Upscale (percentile/tertile cuts).
@@ -45,7 +45,7 @@ Deploy:   drop `index.html` at a repo root, enable GitHub Pages (repo
    with a random line, and a verdict popup (food / not a food) with the definition, a
    Wikipedia link if it is not in Merriam-Webster, and "how it's used ->". A pixel
    **service bell = "new batch"** reshuffles the bubbles from all words.
-2. **Jurafsky epigraph** — "The fancier the restaurant, the more foreign the words on its
+2. **Insight** — "The fancier the restaurant, the more foreign the words on its
    menu." (a finding from Dan Jurafsky, The Language of Food, 2014).
 3. **The 3-D map** — Plotly scatter3d. x = casual->upscale, z = changes-with-price (vertical),
    y = varies-across-descriptions (depth). Fixed camera by default (no spin); click a dot
@@ -61,23 +61,4 @@ Deploy:   drop `index.html` at a repo root, enable GitHub Pages (repo
    Anglocentric caveat-as-insight -> closing amazement), byline, data facts, repo link,
    and a legal/non-affiliation disclaimer. Pixel two-diners (wine + fork, fish + greens).
 
-## Pixel art
-All sprites are drawn in code (no image files): the waiter, the hungry customer, the
-service bell, and the two-diners footer scene (the diners are animated — glass and fork bob).
-
-## Word-classification correction lists (client-side in index.html, mirrored in build_data.py's DROP)
-Maintained by hand-review, word by word:
-- `DROP` — removed entirely (brand names, English words, mislabels, fragments:
-  claypot, aubergine, retro, bistronomic, braised, valrhona, ajo, vivre, sik, ...).
-- `FOOD_WORDS` — force "food" for dishes mis-tagged as proper nouns (shaomai, niçoise,
-  monaka, ...).
-- `NOTFOOD_WORDS` — force "not a food" for places / venue types / techniques / concepts
-  (terroir, umami, bouchon, périgord, bresse, quercy, nikkei, fjord, café, ikejime, ...).
-- `OVERRIDE` — per-word origin fixes + notes (e.g. aji = Japanese fish vs Spanish chili).
-- Plus rules: proper nouns, adjectives and verbs default to "not a food"; otherwise a noun
-  with a definition that is not a place/venue/technique defaults to "food".
-
-## Copy voice (important)
-First-person, natural, humble. NO em-dashes or hyphens as sentence connectors. Avoid
-"foreign" as the neutral default (Anglocentric); prefer "words from other languages" /
-"kept in its own language". The Guide's text is restaurant **introductions**, not menus.
+#
