@@ -1,8 +1,5 @@
 # "Is this a food?" — design notes
 
-An interactive webpage by Yue Yin: a creative, public-facing demo of the Michelin
-foreign-words (culinary loanwords) research. Self-contained single file, meant to be
-shared (e.g. with professors / as a portfolio piece) and hosted on GitHub Pages.
 
 ## Files 
 - `index.html`         — the whole site. Data is inlined as `const DATA = {...}`, so it
